@@ -1,0 +1,6 @@
+{
+  "name": "CareerPilot AI",
+  "description": "CareerPilot AI – Intelligent Career Decisions, Backed by Transparent Insights. Structured occupational dossiers, compensation models, skill-gap diagnostics, and AI-assisted research.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

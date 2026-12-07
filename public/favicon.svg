@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none">
+  <defs>
+    <linearGradient id="cp-fav-grad" x1="2" y1="2" x2="30" y2="30" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4f6442" />
+      <stop offset="55%" stop-color="#748a5e" />
+      <stop offset="100%" stop-color="#a88342" />
+    </linearGradient>
+  </defs>
+  <rect
+    x="1.5"
+    y="1.5"
+    width="29"
+    height="29"
+    rx="8.5"
+    fill="#ebefe2"
+    stroke="url(#cp-fav-grad)"
+    stroke-width="1.8"
+  />
+  <path d="M16 6.2L16 19.2L7.8 23.2L16 6.2Z" fill="#4f6442" />
+  <path d="M16 6.2L24.2 23.2L16 19.2L16 6.2Z" fill="#a88342" />
+  <line x1="16" y1="6.8" x2="16" y2="19.2" stroke="#ebefe2" stroke-width="1.1" stroke-linecap="round" />
+  <circle cx="16" cy="19.2" r="1.5" fill="#ebefe2" />
+</svg>
